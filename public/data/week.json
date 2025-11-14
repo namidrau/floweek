@@ -1,0 +1,100 @@
+{
+  "meta": {
+    "version": "1.0.1",
+    "generatedAt": "2025-11-11T09:00:00Z",
+    "user": {
+      "id": 1,
+      "name": "Namid Rau"
+    }
+  },
+  "week": {
+    "days": [
+      { "id": 1, "name": "Mo", "fullName": "Montag", "energy": 6 },
+      { "id": 2, "name": "Di", "fullName": "Dienstag", "energy": 7 },
+      { "id": 3, "name": "Mi", "fullName": "Mittwoch", "energy": 5 },
+      { "id": 4, "name": "Do", "fullName": "Donnerstag", "energy": 6 },
+      { "id": 5, "name": "Fr", "fullName": "Freitag", "energy": 8 },
+      { "id": 6, "name": "Sa", "fullName": "Samstag", "energy": 4 },
+      { "id": 7, "name": "So", "fullName": "Sonntag", "energy": 3 }
+    ],
+    "tasks": [
+      {
+        "id": 1,
+        "name": "Projektpräsentation vorbereiten",
+        "energy": 7,
+        "duration": 120,
+        "priority": "high",
+        "category": "work",
+        "fixed": true,
+        "day": "Mo",
+        "notes": "Slides überarbeiten, Design prüfen."
+      },
+      {
+        "id": 2,
+        "name": "E-Mails beantworten",
+        "energy": 3,
+        "duration": 30,
+        "priority": "low",
+        "category": "work",
+        "fixed": true,
+        "day": "Mo",
+        "notes": "Rückmeldung an Projektteam senden."
+      },
+      {
+        "id": 3,
+        "name": "Kapitel 3 lesen",
+        "energy": 5,
+        "duration": 60,
+        "priority": "medium",
+        "category": "study",
+        "fixed": true,
+        "day": "Di",
+        "notes": "Kapitel markieren und Zusammenfassung schreiben."
+      },
+      {
+        "id": 4,
+        "name": "Sport - Spaziergang",
+        "energy": 4,
+        "duration": 45,
+        "priority": "low",
+        "category": "health",
+        "fixed": true,
+        "day": "Mi",
+        "notes": "Parkrunde nachmittags."
+      },
+      {
+        "id": 5,
+        "name": "Hausarbeit schreiben",
+        "energy": 8,
+        "duration": 90,
+        "priority": "high",
+        "category": "study",
+        "fixed": true,
+        "day": "Do",
+        "notes": "Einleitung finalisieren."
+      },
+      {
+        "id": 6,
+        "name": "Zimmer aufräumen",
+        "energy": 3,
+        "duration": 40,
+        "priority": "low",
+        "category": "personal",
+        "fixed": false,
+        "day": "flex",
+        "notes": "Boden wischen, Schreibtisch aufräumen."
+      },
+      {
+        "id": 7,
+        "name": "Kreativprojekt starten",
+        "energy": 6,
+        "duration": 120,
+        "priority": "medium",
+        "category": "creative",
+        "fixed": false,
+        "day": "flex",
+        "notes": "Brainstorming und erste Entwürfe."
+      }
+    ]
+  }
+}
